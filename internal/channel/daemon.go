@@ -44,7 +44,7 @@ func Manifest() meta.Manifest {
 		ID:              PluginID,
 		Name:            "OfficeAce（华为云盘古助手）",
 		DefaultChannels: []meta.DefaultChannel{{ID: PluginID, Name: "OfficeAce", Config: map[string]any{}}},
-		Version:         "1.0.0",
+		Version:         "1.0.1",
 		Protocol:        meta.ProtocolRng{Min: 1, Max: 1},
 		Execution: meta.Execution{
 			Control:      plugin.ModeCall,

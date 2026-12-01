@@ -1,7 +1,6 @@
 {
   "schema": 1,
   "id": "officeace",
-  "kind": "channel",
   "model": "officeace/glm-5.3",
   "live_model": "officeace/glm-5.3",
   "auth": {
