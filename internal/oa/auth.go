@@ -389,7 +389,12 @@ func (s *Store) List() ([]*Auth, error) {
 		if e.IsDir() || !strings.HasSuffix(e.Name(), ".json") {
 			continue
 		}
-		a, err := s.Load(strings.TrimSuffix(e.Name(), ".json"))
+		name := strings.TrimSuffix(e.Name(), ".json")
+		// 共享 auths 目录，按前缀认领本插件凭据（W3-58）
+		if !strings.HasPrefix(name, AuthPrefix+"-") {
+			continue
+		}
+		a, err := s.Load(name)
 		if err != nil {
 			continue
 		}
