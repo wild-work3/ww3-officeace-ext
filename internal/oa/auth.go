@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"wild-work3/officeace-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // Auth 是落盘的凭据事实（<data>/auths/officeace-<uid>.json）。

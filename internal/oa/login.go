@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"wild-work3/officeace-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // 自助 OAuth 登录：不依赖本机 OfficeAce 桌面端，自己跑完华为云授权码 + PKCE + DPoP。

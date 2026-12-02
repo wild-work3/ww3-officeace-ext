@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"wild-work3/officeace-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // ---------- W3-24 模型前缀校验（本批踩坑重点） ----------

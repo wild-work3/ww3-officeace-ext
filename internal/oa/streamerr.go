@@ -7,7 +7,7 @@ import (
 	"io"
 	"strings"
 
-	"wild-work3/officeace-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // 华为网关有时返回 **HTTP 200 + 流内错误帧**（如 data:{"error":{"code":"81111",...}}）。

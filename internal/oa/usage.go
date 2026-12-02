@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"wild-work3/officeace-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // 云侧按天消耗（积分 + token）。

@@ -8,7 +8,7 @@ import (
 	"regexp"
 	"strings"
 
-	"wild-work3/officeace-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // Error 是带错误分类的上游错误（旧版 provider.Error 的替代）。

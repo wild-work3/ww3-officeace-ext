@@ -6,8 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"wild-work3/officeace-ext/internal/protocol/errkind"
-	"wild-work3/officeace-ext/internal/protocol/meta"
+	"github.com/wild-work3/ww3-protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/meta"
 )
 
 // 订阅/配额/签到（网关控制面，V11 签名，**不带 /v2**）。

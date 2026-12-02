@@ -1,6 +1,6 @@
 package oa
 
-import "wild-work3/officeace-ext/internal/protocol/meta"
+import "github.com/wild-work3/ww3-protocol/meta"
 
 // knownModels 是本渠道实测/目录里出现过的模型 ID。
 //

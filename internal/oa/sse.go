@@ -7,8 +7,8 @@ import (
 	"io"
 	"strings"
 
-	"wild-work3/officeace-ext/internal/protocol/chat"
-	"wild-work3/officeace-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/chat"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // Emitter 推送一个增量事件。

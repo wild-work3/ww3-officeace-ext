@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"wild-work3/officeace-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // 双层凭据续期（R70）。

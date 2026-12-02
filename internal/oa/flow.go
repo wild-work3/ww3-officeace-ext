@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"wild-work3/officeace-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // 登录流程状态持久化（<data>/auths/flows/<flow_id>.json）。

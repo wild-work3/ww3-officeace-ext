@@ -12,8 +12,8 @@ import (
 	"strings"
 	"time"
 
-	"wild-work3/officeace-ext/internal/protocol/errkind"
-	"wild-work3/officeace-ext/internal/protocol/meta"
+	"github.com/wild-work3/ww3-protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/meta"
 )
 
 // DefaultChatThrottleInterval 是对话端点默认最小间隔。

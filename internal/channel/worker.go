@@ -5,12 +5,12 @@ import (
 	"encoding/json"
 	"strings"
 	"time"
-	"wild-work3/officeace-ext/internal/protocol/stat"
+	"github.com/wild-work3/ww3-protocol/stat"
 
 	"wild-work3/officeace-ext/internal/oa"
-	"wild-work3/officeace-ext/internal/protocol/chat"
-	"wild-work3/officeace-ext/internal/protocol/errkind"
-	"wild-work3/officeace-ext/internal/protocol/plugin"
+	"github.com/wild-work3/ww3-protocol/chat"
+	"github.com/wild-work3/ww3-protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/plugin"
 )
 
 // emitError 标记「发给 core 失败」（与上游错误区分开 → Conn）。
