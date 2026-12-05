@@ -152,7 +152,7 @@ func main() {
 	case "credits":
 		fmt.Println(cli.RedactJSON(callOnce("credits.get", map[string]any{"config": nCredits.cfg(), "uid": *creditsUID})))
 	case "checkin":
-		fmt.Println(cli.RedactJSON(callOnce("accounts.checkin", map[string]any{"config": nCheckin.cfg(), "uid": *checkinUID})))
+		fmt.Println(cli.RedactJSON(callOnce("rewards.claim", map[string]any{"config": nCheckin.cfg(), "uid": *checkinUID})))
 	case "refresh":
 		fmt.Println(cli.RedactJSON(callOnce("accounts.refresh", map[string]any{"config": nRefresh.cfg(), "uid": *refreshUID})))
 	case "chat":
